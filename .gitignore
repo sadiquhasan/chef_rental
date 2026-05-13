@@ -1,0 +1,92 @@
+# Dependencies
+node_modules/
+*/node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+
+# Build directories
+dist/
+build/
+.expo/
+.expo-shared/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Firebase
+.firebase/
+
+# Testing
+.jest/
+
+# Expo
+.expo-shared/
+
+# React Native / Expo
+.gradle
+.m2
+*.iml
+local.properties
+
+# Backend
+backend/logs/
+backend/.env
+backend/uploads/
+
+# Admin
+admin/build/
+admin/.env
+
+# Mobile
+mobile/.expo/
+mobile/dist/
+mobile/build/
+
+# Miscellaneous
+*.bak
+*.swp
+.cache/
+.parcel-cache/
+dist/
